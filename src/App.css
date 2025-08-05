@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: "Quicksand", sans-serif;
+  background: linear-gradient(135deg, #ffe0ec, #ffc3a0);
+}
+
+.css-1dgmmce-MuiInputBase-root-MuiInput-root-MuiSelect-root {
+  width: 8rem;
+}

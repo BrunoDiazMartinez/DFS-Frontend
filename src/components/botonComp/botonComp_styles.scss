@@ -1,0 +1,20 @@
+.btn-main {
+  background-color: #ff6b81;
+  color: white;
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 0.7rem;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 12rem;
+  transition: 0.3s;
+  font-family: inherit;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-main:hover,
+.btn-main:focus {
+  background-color: #ff4e6b;
+  outline: none;
+}
